@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bliss | Premium Bakery</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Sweet<span>Bliss.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#special">Specials</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="cart-btn" onclick="toggleCart()">
+                🛒 Cart <span id="cart-count">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">FRESHLY BAKED WITH LOVE</span>
+
+            <h1>Life is Sweet.<br>
+                Make it <span>Delicious!</span>
+            </h1>
+
+            <p>
+                Discover the magic of freshly baked cakes,
+                delicious pastries and handmade desserts.
+                Every bite is a little piece of happiness.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">Explore Menu</a>
+                <a href="#about" class="secondary-btn">Our Story</a>
+            </div>
+
+            <div class="hero-rating">
+                ⭐⭐⭐⭐⭐ <span>Made with love, served with joy.</span>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900"
+                 alt="Delicious chocolate cake">
+            <div class="floating-card">
+                <span>🎂</span>
+                <div>
+                    <strong>Freshly Baked</strong>
+                    <small>Every single day</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature">
+            <span>🥐</span>
+            <h3>Fresh Ingredients</h3>
+            <p>Only quality ingredients.</p>
+        </div>
+
+        <div class="feature">
+            <span>🎂</span>
+            <h3>Custom Cakes</h3>
+            <p>Made for your special moments.</p>
+        </div>
+
+        <div class="feature">
+            <span>🚚</span>
+            <h3>Fast Delivery</h3>
+            <p>Freshness at your doorstep.</p>
+        </div>
+
+        <div class="feature">
+            <span>❤️</span>
+            <h3>Made with Love</h3>
+            <p>Happiness in every bite.</p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900"
+                 alt="Fresh bakery items">
+        </div>
+
+        <div class="about-content">
+            <span class="tagline">OUR LITTLE STORY</span>
+            <h2>Baking Happiness,<br>One Bite at a Time.</h2>
+            <p>
+                Welcome to Sweet Bliss! We believe every celebration
+                deserves something sweet. From beautiful birthday cakes
+                to delicious cookies, our bakery brings fresh flavours
+                and happiness to your table.
+            </p>
+            <a href="#products" class="primary-btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="section-heading">
+            <span class="tagline">OUR DELICIOUS COLLECTION</span>
+            <h2>Explore Our <span>Bakery Menu</span></h2>
+            <p>Handcrafted treats for every sweet craving.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
+                <div class="product-info">
+                    <span class="category">BEST SELLER</span>
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich chocolate cream and soft layers.</p>
+                    <div class="product-bottom">
+                        <strong>₹599</strong>
+                        <button onclick="addToCart('Chocolate Cake',599)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Cupcakes">
+                <div class="product-info">
+                    <span class="category">CUSTOM FAVOURITE</span>
+                    <h3>Vanilla Cupcakes</h3>
+                    <p>Soft vanilla cupcakes with creamy frosting.</p>
+                    <div class="product-bottom">
+                        <strong>₹199</strong>
+                        <button onclick="addToCart('Vanilla Cupcakes',199)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Croissants">
+                <div class="product-info">
+                    <span class="category">FRESH DAILY</span>
+                    <h3>Butter Croissant</h3>
+                    <p>Golden, crispy and deliciously buttery.</p>
+                    <div class="product-bottom">
+                        <strong>₹120</strong>
+                        <button onclick="addToCart('Butter Croissant',120)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Donuts">
+                <div class="product-info">
+                    <span class="category">POPULAR</span>
+                    <h3>Chocolate Donuts</h3>
+                    <p>Soft donuts covered in chocolate glaze.</p>
+                    <div class="product-bottom">
+                        <strong>₹149</strong>
+                        <button onclick="addToCart('Chocolate Donuts',149)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Strawberry dessert">
+                <div class="product-info">
+                    <span class="category">SPECIAL</span>
+                    <h3>Strawberry Dessert</h3>
+                    <p>Fresh strawberries with creamy layers.</p>
+                    <div class="product-bottom">
+                        <strong>₹249</strong>
+                        <button onclick="addToCart('Strawberry Dessert',249)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600" alt="Cookies">
+                <div class="product-info">
+                    <span class="category">FRESHLY BAKED</span>
+                    <h3>Chocolate Cookies</h3>
+                    <p>Crunchy cookies with chocolate chips.</p>
+                    <div class="product-bottom">
+                        <strong>₹99</strong>
+                        <button onclick="addToCart('Chocolate Cookies',99)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="special" id="special">
+        <div class="special-content">
+            <span>🎉 LIMITED TIME OFFER</span>
+            <h2>Make Your Day<br>Extra Sweet!</h2>
+            <p>Get 20% OFF on your first bakery order.</p>
+            <a href="#products" class="primary-btn">Order Now</a>
+        </div>
+        <div class="special-image">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800"
+                 alt="Birthday celebration cake">
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="section-heading">
+            <span class="tagline">WE WOULD LOVE TO HEAR FROM YOU</span>
+            <h2>Let's Make Something <span>Sweet!</span></h2>
+        </div>
+
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="primary-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h2>Your Cart 🛒</h2>
+            <button onclick="toggleCart()">✕</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            <h3>Total: ₹<span id="cart-total">0</span></h3>
+            <button onclick="checkout()" class="primary-btn">Place Order</button>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">Sweet<span>Bliss.</span></a>
+        <p>Made with ❤️ for every sweet moment.</p>
+        <p>© 2026 Sweet Bliss Bakery. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
